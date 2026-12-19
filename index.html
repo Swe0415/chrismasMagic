@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>A Little Christmas Magic 🎄</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="snow"></canvas>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <audio id="music" loop>
+        <source src="assets/christmas.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="music-btn">♫</button>
+
+    <main class="container">
+
+        <!-- INTRO -->
+        <section class="screen active" id="intro">
+            <div class="stars">✦　✧　✦</div>
+
+            <div class="top-label">DECEMBER 25 · CHRISTMAS DAY</div>
+
+            <div class="tree">🎄</div>
+
+            <p class="small-text">A special little gift for you</p>
+
+            <h1>
+                A Little<br>
+                <span>Christmas Magic</span>
+            </h1>
+
+            <p class="description">
+                This Christmas, I made something special
+                just for you.
+            </p>
+
+            <div class="countdown" id="countdown">
+                <div><strong id="days">00</strong><small>Days</small></div>
+                <div><strong id="hours">00</strong><small>Hours</small></div>
+                <div><strong id="minutes">00</strong><small>Minutes</small></div>
+                <div><strong id="seconds">00</strong><small>Seconds</small></div>
+            </div>
+
+            <button class="main-btn" id="startBtn">
+                Open Your Christmas Gift <span>♡</span>
+            </button>
+
+            <p class="bottom-note">Made with love ✨</p>
+        </section>
+
+        <!-- GIFT -->
+        <section class="screen" id="gift">
+            <p class="eyebrow">A LITTLE SURPRISE</p>
+            <h2>Your Christmas<br>Present is Here!</h2>
+
+            <div class="gift-wrap" id="giftBox">
+                <div class="gift-emoji">🎁</div>
+                <div class="gift-hint">Tap to open</div>
+            </div>
+
+            <p class="description">
+                There's something special waiting inside...
+            </p>
+        </section>
+
+        <!-- CHRISTMAS TREE -->
+        <section class="screen" id="treeScreen">
+            <p class="eyebrow">LET IT SHINE</p>
+            <h2>Christmas Magic ✨</h2>
+
+            <div class="big-tree">
+                <div class="tree-star">⭐</div>
+                <div class="tree-part part1">🎄</div>
+                <div class="tree-lights">🔴 🟡 🔵 🟡 🔴</div>
+            </div>
+
+            <p class="description">
+                May your days be filled with warmth,
+                happiness and beautiful moments.
+            </p>
+
+            <button class="main-btn next-btn">
+                Our Memories →
+            </button>
+        </section>
+
+        <!-- MEMORIES -->
+        <section class="screen" id="memories">
+            <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+            <h2>Our Memories 📸</h2>
+
+            <div class="photo-card">
+                <img id="memoryImage" src="photo1.avif" alt="Our memory">
+                <div class="photo-caption" id="photoCaption">
+                    Every little moment is special. ♡
+                </div>
+            </div>
+
+            <div class="photo-controls">
+                <button id="prevPhoto">❮</button>
+                <span id="photoCounter">01 / 03</span>
+                <button id="nextPhoto">❯</button>
+            </div>
+
+            <p class="description">
+                Every little moment becomes a beautiful memory.
+            </p>
+
+            <button class="main-btn next-btn">
+                Read My Letter 💌
+            </button>
+        </section>
+
+        <!-- LETTER -->
+        <section class="screen" id="letter">
+            <p class="eyebrow">WORDS FROM MY HEART</p>
+            <h2>A Christmas Letter 💌</h2>
+
+            <div class="letter-card">
+                <div class="letter-icon">✉️</div>
+                <h3>Dear You,</h3>
+
+                <p>
+                    Merry Christmas! 🎄
+                    <br><br>
+                    This Christmas, I just want to remind
+                    you how special you are.
+                    <br><br>
+                    Thank you for being part of my beautiful
+                    memories. Every little moment becomes
+                    more meaningful because of you.
+                    <br><br>
+                    I hope your days are filled with happiness,
+                    warm smiles, beautiful dreams and endless
+                    reasons to smile.
+                    <br><br>
+                    May this Christmas bring you everything
+                    your heart wishes for.
+                    <br><br>
+                    With love, always. ❤️
+                </p>
+
+                <div class="signature">With Love ♡</div>
+            </div>
+
+            <button class="main-btn next-btn">
+                One Last Surprise ✨
+            </button>
+        </section>
+
+        <!-- FINAL -->
+        <section class="screen" id="final">
+            <div class="final-stars">✨ ⭐ ✨</div>
+            <div class="final-icon">🎅🏻</div>
+
+            <p class="eyebrow">A WISH JUST FOR YOU</p>
+
+            <h1>Merry<br><span>Christmas!</span></h1>
+
+            <div class="heart">❤️</div>
+
+            <p class="description">
+                May your Christmas be as wonderful
+                as the memories we've made.
+                <br>
+                Here's to more beautiful moments ahead.
+            </p>
+
+            <div class="final-message">
+                You are my favorite Christmas gift. ♡
+            </div>
+
+            <button class="main-btn" id="replayBtn">
+                ↻ Experience Again
+            </button>
+
+            <p class="bottom-note">Made with love, just for you.</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
